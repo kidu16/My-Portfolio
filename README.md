@@ -41,8 +41,9 @@ personalPortfolio/
 │
 ├── photo_2026-07-20_15-29-51.jpg # Profile photo used in the hero section
 │
-├── cv/
-│   └── Gkidan_cv.pdf             # CV file (create this folder and add your PDF)
+
+  ├── Gkidan_CV.pdf          # CV file
+       # CV file (create this folder and add your PDF)
 │
 └── README.md                     # This file
 ```
